@@ -1,15 +1,8 @@
 # Hi, I'm Jake 👋
 
-I’m a software engineer who loves building things that make a difference — whether that’s crafting delightful user experiences, designing resilient systems, or solving the kinds of problems that keep entire teams moving forward.
+I’m a software engineer who loves building things that make a difference — whether that’s crafting delightful user experiences, designing resilient systems, or solving the kinds of problems that keep us moving forward.
 
-## 🛠 What I Work With
-- **Languages & Frameworks:** Swift, SwiftUI, Python TypeScript, Next.js, React, Node.js, Kotlin, bash
-- **Platforms:** iOS, macOS, Web, Android, Cloud (Azure, AWS), Raspberry Pi
-- **Specialties:** System design, app architecture, CI/CD automation, performance tuning, developer tooling & experience
-- **Databases & Storage:** MongoDB, PostgreSQL, Cosmos DB, Redis
-- **DevOps & Infra:** Docker, GitHub Actions, NGINX, managed networking gear/hardware
-
-I enjoy working across the stack to see the full picture — from the front-end details that shape the customer’s first impression, to the backend systems that keep things fast, reliable, and cost-efficient.
+I enjoy working across the stack to see the full picture across a range of technologies — from the front-end details that shape the customer’s first impression, to the backend systems that keep things fast, reliable, and cost-efficient.
 
 ## 🚀 What Drives Me
 - Building products that actually *earn* their place in someone’s daily life  
