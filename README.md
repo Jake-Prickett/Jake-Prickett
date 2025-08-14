@@ -1,6 +1,6 @@
 # Hi, I'm Jake 👋
 
-I build software that makes a real impact — from crafting effortless user experiences to engineering systems built for the long haul. I connect the dots between what people see and the invisible machinery that keeps it all running smoothly (aka, the stuff nobody notices until it breaks).  
+I’m a software engineer who loves building things that make a difference — whether that’s crafting delightful user experiences, designing resilient systems, or solving the kinds of problems that keep "things" moving forward.
 
 A big fan of all things Swift (let’s call it a “healthy obsession”), I’m eager to share what I’ve learned, contribute to open source, and keep growing through technical writing.  
 
