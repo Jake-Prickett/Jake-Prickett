@@ -1,4 +1,4 @@
-# Hi, I'm Jake 👋
+# Hiya, I'm Jake 👋
 
 I’m a software engineer who loves building things that make a difference — whether that’s crafting delightful user experiences, designing resilient systems, or solving the kinds of problems that keep "things" moving forward.
 
@@ -12,7 +12,7 @@ A big fan of all things Swift (let’s call it a “healthy obsession”), I’m
 
 ## 🌱 Outside of Code
 When I’m not deep in a build or sketching out architecture diagrams, you’ll probably find me:  
-- 🎣 Fly fishing in Michigan’s rivers and streams (sometimes catching more bugs than fish)  
+- 🎣 Fly fishing in Michigan’s rivers and streams (sometimes catching more trees than fish)  
 - 🏡 Tinkering with smart home projects and network setups I probably don’t *need*  
 - 🍳 Experimenting with recipes (and automating the planning of them, because of course)  
 - 👨‍👩‍👧‍👦 Spending time with my wife and two kids, usually outdoors  
