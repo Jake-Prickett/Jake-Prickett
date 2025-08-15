@@ -2,8 +2,6 @@
 
 I’m a software engineer who loves building things that make a difference — whether that’s crafting delightful user experiences, designing resilient systems, or solving the kinds of problems that keep "things" moving forward.
 
-A big fan of all things Swift (let’s call it a “healthy obsession”), I’m eager to share what I’ve learned, contribute to open source, and keep growing through technical writing.  
-
 ## 🚀 What Drives Me
 - Building products that actually *earn* their place in someone’s daily life  
 - Bridging gaps between platforms, teams, and skill sets  
