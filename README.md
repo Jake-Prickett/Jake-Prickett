@@ -1,22 +1,12 @@
-# Hiya, I'm Jake 👋
+# Hey, I'm Jake 👋
 
-I’m a software engineer who loves building things that make a difference — whether that’s crafting delightful user experiences, designing resilient systems, or solving the kinds of problems that keep "things" moving forward.
-
-## 🚀 What Drives Me
-- Building products that actually *earn* their place in someone’s daily life  
-- Bridging gaps between platforms, teams, and skill sets  
-- Enabling others to move faster and with more confidence  
-- Keeping a sharp eye on scalability, maintainability, and user happiness  
+Software engineer passionate about building products that make a difference — great UX, resilient systems, and teams that move fast with confidence.
 
 ## 🌱 Outside of Code
-When I’m not deep in a build or sketching out architecture diagrams, you’ll probably find me:  
-- 🎣 Fly fishing in Michigan’s rivers and streams (sometimes catching more trees than fish)  
-- 🏡 Tinkering with smart home projects and network setups I probably don’t *need*  
-- 🍳 Experimenting with recipes (and automating the planning of them, because of course)  
-- 👨‍👩‍👧‍👦 Spending time with my wife and two kids, usually outdoors  
+- 🎣 Fly fishing Michigan's rivers  
+- 🏡 Smart home tinkering  
+- 🍳 Cooking (and automating the meal planning, naturally)  
+- 👨‍👩‍👧‍👦 Time with my wife and two kids  
 
 ## 📫 Connect
-- **LinkedIn:** [linkedin.com/in/jacob-prickett/](https://www.linkedin.com/in/jacob-prickett/)  
-- **Website/Blog:** [prickles.tech](https://prickles.tech)  
-
-> “Great software isn’t just written — it’s designed, shared, and grown together.”
+- **LinkedIn:** [linkedin.com/in/jacob-prickett/](https://www.linkedin.com/in/jacob-prickett/)
